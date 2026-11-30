@@ -1,4 +1,4 @@
-# 🌱 PlantCare — Smart Plant Monitoring System
+# PlantCare — Smart Plant Monitoring System
 
 ![ESP32-S3](https://img.shields.io/badge/Hardware-ESP32--S3-216244) ![C++](https://img.shields.io/badge/Firmware-C%2B%2B-00599C) ![Arduino](https://img.shields.io/badge/Arduino-IDE-00979D) ![IoT](https://img.shields.io/badge/Project-IoT-28815a)
 
